@@ -1,6 +1,10 @@
+style:
+
+
+
 body{
     background-color: pink;
-    color: purple (205, 123, 8);
+    color: rgb(205, 123, 8);
     font-family: "Epunda Slab", serif;
     margin: 0px;
 }
@@ -23,7 +27,7 @@ p{
 }
 
 section{
-background-color:pink (20, 209, 209);
+background-color: pink (20, 209, 209);
 padding-bottom: 80px;
 padding-top: 80px;
 display: flex;
